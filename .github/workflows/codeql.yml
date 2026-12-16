@@ -2,11 +2,11 @@ name: "CodeQL"
 
 on:
   push:
-    branches: ["main", "CU-*", "SRU*"]
+    branches: ["prowide-iso20022", "CU-*", "SRU*"]
     paths:
       - iso20022-core/src
   pull_request:
-    branches: ["main"]
+    branches: ["prowide-iso20022"]
     paths:
       - iso20022-core/src
   schedule:
